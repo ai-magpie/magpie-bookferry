@@ -1,21 +1,15 @@
 {
   "sections": [
-    "llm",
-    "video-models",
-    "image-models",
-    "audio-models",
-    "3d-models",
-    "model-platforms",
-    "local-inference",
-    "coding-agents",
-    "ai-ide",
-    "agent-frameworks",
-    "skills",
-    "mcp",
-    "ai-search",
-    "knowledge-base",
-    "productivity",
-    "learning",
-    "model-catalogs"
+    "reading-community",
+    "book-lists",
+    "book-media",
+    "publishers",
+    "ebook-platforms",
+    "web-novels",
+    "bookstores",
+    "libraries",
+    "public-domain",
+    "reading-tools",
+    "audiobooks"
   ]
 }

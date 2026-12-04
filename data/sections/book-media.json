@@ -1,0 +1,47 @@
+{
+  "id": "book-media",
+  "title": "书评媒体与文学杂志",
+  "description": "媒体书评、作家访谈和文学刊物，提供比短评更长的判断。",
+  "items": [
+    {
+      "name": "The New York Times Book Review",
+      "url": "https://www.nytimes.com/section/books/review",
+      "description": "《纽约时报》书评版，新书评论与畅销榜的风向标。"
+    },
+    {
+      "name": "London Review of Books",
+      "url": "https://www.lrb.co.uk/",
+      "description": "英国老牌书评杂志，长文评论兼顾文学与思想。"
+    },
+    {
+      "name": "The New York Review of Books",
+      "url": "https://www.nybooks.com/",
+      "description": "美国知识界的长文书评，适合读深一点的文学与社科。"
+    },
+    {
+      "name": "Literary Hub",
+      "url": "https://lithub.com/",
+      "description": "聚合文学新闻、书评与作家访谈的英文日更站。"
+    },
+    {
+      "name": "The Paris Review",
+      "url": "https://www.theparisreview.org/",
+      "description": "文学杂志与作家访谈档案，看创作者怎么谈创作。"
+    },
+    {
+      "name": "Granta",
+      "url": "https://granta.com/",
+      "description": "英国文学杂志，以发掘新锐小说与非虚构写作著称。"
+    },
+    {
+      "name": "上海书评",
+      "url": "https://www.thepaper.cn/list_26878",
+      "description": "澎湃新闻的书评频道，华语写作名家与学术书评集中。"
+    },
+    {
+      "name": "单读",
+      "url": "https://www.owspace.com/read.html",
+      "description": "单向空间出品的文学与思想媒体，书评、访谈与播客并重。"
+    }
+  ]
+}

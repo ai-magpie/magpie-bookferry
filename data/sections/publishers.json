@@ -1,0 +1,52 @@
+{
+  "id": "publishers",
+  "title": "出版品牌",
+  "description": "出版社和独立出版品牌，顺着品牌品味找下一本。",
+  "items": [
+    {
+      "name": "理想国",
+      "url": "https://www.ilixiangguo.com/",
+      "description": "广西师大出版社旗下的出版品牌，人文社科与华语文学见长。"
+    },
+    {
+      "name": "读库",
+      "url": "https://www.duku.cn/",
+      "description": "以 MOOK 起家的出版品牌，非虚构与人文选题稳定。"
+    },
+    {
+      "name": "上海译文出版社",
+      "url": "https://www.yiwen.com.cn/",
+      "description": "外国文学翻译的重镇，经典与当代作家的中译本齐全。"
+    },
+    {
+      "name": "新经典",
+      "url": "https://www.readinglife.com/",
+      "description": "外国文学与华语原创并重，马尔克斯、东野圭吾的中文版都出自这里。"
+    },
+    {
+      "name": "译林出版社",
+      "url": "https://www.yilin.com/",
+      "description": "江苏的翻译文学出版社，经典与当代外国文学并重。"
+    },
+    {
+      "name": "中信出版集团",
+      "url": "https://www.citicpub.com/",
+      "description": "商业、社科与前沿思想类图书的主力出版社。"
+    },
+    {
+      "name": "后浪",
+      "url": "https://www.hinabook.com/",
+      "description": "综合性出版公司，电影、艺术、历史与童书品牌线丰富。"
+    },
+    {
+      "name": "Penguin",
+      "url": "https://www.penguin.co.uk/",
+      "description": "英国企鹅出版社，经典文学与大众纸皮书的代名词。"
+    },
+    {
+      "name": "Fitzcarraldo Editions",
+      "url": "https://fitzcarraldoeditions.com/",
+      "description": "以蓝色封面著称的英国独立出版社，专注文学与思想随笔。"
+    }
+  ]
+}

@@ -1,25 +1,109 @@
 {
-  "comment": "最近复核于 2026-11-29：403 反爬策略可能随站点调整，巡检时若某域名恢复可访问，结果会按 ok 计并无需移除条目。",
+  "comment": "最近复核于 2026-12-04。海外站点在当前网络下常不可达或返回 403，标记后巡检只报真正的失效链接；网络恢复可访问时仍按 ok 计，无需移除条目。",
   "knownRestricted": [
     {
-      "host": "platform.openai.com",
-      "reason": "文档站对自动化请求返回 403"
+      "host": "goodreads.com",
+      "reason": "当前网络环境下不可达"
     },
     {
-      "host": "www.midjourney.com",
+      "host": "thestorygraph.com",
       "reason": "反爬返回 403"
     },
     {
-      "host": "www.canva.com",
+      "host": "librarything.com",
       "reason": "反爬返回 403"
     },
     {
-      "host": "www.genspark.ai",
+      "host": "fivebooks.com",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "shepherd.com",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "thebookerprizes.com",
       "reason": "反爬返回 403"
     },
     {
-      "host": "www.adobe.com",
-      "reason": "部分页面反爬返回 403"
+      "host": "nationalbook.org",
+      "reason": "海外站点，巡检时偶发 502/超时"
+    },
+    {
+      "host": "pulitzer.org",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "nytimes.com",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "lrb.co.uk",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "nybooks.com",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "theparisreview.org",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "granta.com",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "play.google.com",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "kobo.com",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "qimao.com",
+      "reason": "Node fetch 握手失败，浏览器可正常访问"
+    },
+    {
+      "host": "royalroad.com",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "webnovel.com",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "archiveofourown.org",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "bookshop.org",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "abebooks.com",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "archive.org",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "worldcat.org",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "gutenberg.org",
+      "reason": "自动化请求偶发 503 限流"
+    },
+    {
+      "host": "hathitrust.org",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "ctext.org",
+      "reason": "反爬返回 403"
     }
   ]
 }

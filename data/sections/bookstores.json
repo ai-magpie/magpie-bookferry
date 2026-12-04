@@ -1,0 +1,42 @@
+{
+  "id": "bookstores",
+  "title": "购书与二手书",
+  "description": "新书比价、独立书店和二手/绝版书交易，兼顾价格与稀缺。",
+  "items": [
+    {
+      "name": "当当",
+      "url": "https://www.dangdang.com/",
+      "description": "老牌中文网上书店，纸质书品类全、活动频繁。"
+    },
+    {
+      "name": "京东图书",
+      "url": "https://book.jd.com/",
+      "description": "京东的图书频道，自营物流快，常有大促满减。"
+    },
+    {
+      "name": "孔夫子旧书网",
+      "url": "https://www.kongfz.com/",
+      "description": "国内最大的二手书与古旧书交易平台，绝版书在这里找。"
+    },
+    {
+      "name": "多抓鱼",
+      "url": "https://www.duozhuayu.com/",
+      "description": "二手书循环平台，品相分级与回收定价比较省心。"
+    },
+    {
+      "name": "中国图书网",
+      "url": "https://www.bookschina.com/",
+      "description": "主打折扣库存书的中文网上书店，适合淘便宜好书。"
+    },
+    {
+      "name": "Bookshop.org",
+      "url": "https://bookshop.org/",
+      "description": "买新书可以支持独立书店的英文平台，部分收入分给书店。"
+    },
+    {
+      "name": "AbeBooks",
+      "url": "https://www.abebooks.com/",
+      "description": "亚马逊旗下的旧书与珍本平台，外文绝版书资源多。"
+    }
+  ]
+}

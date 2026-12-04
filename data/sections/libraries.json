@@ -1,0 +1,37 @@
+{
+  "id": "libraries",
+  "title": "图书馆与借阅",
+  "description": "公共图书馆和数字借阅服务，用借书证免费读到新书。",
+  "items": [
+    {
+      "name": "国家图书馆",
+      "url": "https://www.nlc.cn/web/index.shtml",
+      "description": "中国国家图书馆官网，馆藏检索、数字资源与借阅服务入口。"
+    },
+    {
+      "name": "上海图书馆",
+      "url": "https://www.library.sh.cn/",
+      "description": "上海图书馆官网，上图借阅证可远程访问大量数据库。"
+    },
+    {
+      "name": "Libby",
+      "url": "https://libbyapp.com/",
+      "description": "OverDrive 的图书馆借阅 App，用本地借书证免费借电子书。"
+    },
+    {
+      "name": "Hoopla",
+      "url": "https://www.hoopladigital.com/",
+      "description": "北美图书馆常配的数字借阅服务，电子书、有声书与漫画。"
+    },
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/",
+      "description": "非营利数字图书馆，借阅扫描版旧书，也存档网页与音视频。"
+    },
+    {
+      "name": "WorldCat",
+      "url": "https://www.worldcat.org/",
+      "description": "全球图书馆联合目录，查一本书在哪些馆有纸本收藏。"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "audiobooks",
+  "title": "有声书与讲书",
+  "description": "有声书、讲书解读和读书播客，通勤做家务时也能「读」。",
+  "items": [
+    {
+      "name": "喜马拉雅",
+      "url": "https://www.ximalaya.com/",
+      "description": "国内最大的音频平台，有声书、广播剧与播客都能找到。"
+    },
+    {
+      "name": "懒人听书",
+      "url": "https://www.lanrentingshu.com/",
+      "description": "老牌有声书平台，小说演播与评书资源丰富。"
+    },
+    {
+      "name": "蜻蜓FM",
+      "url": "https://www.qtfm.cn/",
+      "description": "综合音频平台，有声书、电台与人文节目并重。"
+    },
+    {
+      "name": "Audible",
+      "url": "https://www.audible.com/",
+      "description": "亚马逊旗下的有声书平台，英文有声书资源丰富，也含播客。"
+    },
+    {
+      "name": "LibriVox",
+      "url": "https://librivox.org/",
+      "description": "志愿者录制的公版有声书，全部免费，英文经典为主。"
+    },
+    {
+      "name": "帆书",
+      "url": "https://www.dushu365.com/",
+      "description": "原樊登读书，以 45 分钟讲书为主，偏实用与成长类。"
+    },
+    {
+      "name": "得到",
+      "url": "https://www.dedao.cn/",
+      "description": "知识服务平台，每天听本书与电子书、课程结合。"
+    },
+    {
+      "name": "小宇宙",
+      "url": "https://www.xiaoyuzhoufm.com/",
+      "description": "中文播客平台，读书类节目与作家访谈集中，适合按节目找书。"
+    }
+  ]
+}

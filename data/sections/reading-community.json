@@ -1,0 +1,37 @@
+{
+  "id": "reading-community",
+  "title": "书评与阅读社区",
+  "description": "评分、书评、阅读进度和书友动态，找书前先看真实读者的判断。",
+  "items": [
+    {
+      "name": "豆瓣读书",
+      "url": "https://book.douban.com/",
+      "description": "中文读者最常用的图书评分与书评社区，想读、在读、读过一目了然。"
+    },
+    {
+      "name": "Goodreads",
+      "url": "https://www.goodreads.com/",
+      "description": "全球最大的英文读者社区，书评、书单与年度阅读挑战都在这里。"
+    },
+    {
+      "name": "The StoryGraph",
+      "url": "https://www.thestorygraph.com/",
+      "description": "按心情、节奏和篇幅找书的英文社区，推荐比评分更细。"
+    },
+    {
+      "name": "LibraryThing",
+      "url": "https://www.librarything.com/",
+      "description": "老牌藏书目录社区，适合整理个人书架与冷门书目。"
+    },
+    {
+      "name": "Fable",
+      "url": "https://fable.co/",
+      "description": "把读书会搬进 App 的社交阅读社区，适合和朋友共读。"
+    },
+    {
+      "name": "BookWyrm",
+      "url": "https://joinbookwyrm.com/",
+      "description": "去中心化的开源阅读社区，可自建实例，阅读数据归自己。"
+    }
+  ]
+}

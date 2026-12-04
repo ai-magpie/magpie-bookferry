@@ -1,0 +1,52 @@
+{
+  "id": "web-novels",
+  "title": "网络小说与同人",
+  "description": "连载网文、轻小说和同人创作，按题材和更新追更。",
+  "items": [
+    {
+      "name": "起点中文网",
+      "url": "https://www.qidian.com/",
+      "description": "阅文旗下的男频网文大站，玄幻、都市与科幻连载最全。"
+    },
+    {
+      "name": "晋江文学城",
+      "url": "https://www.jjwxc.net/",
+      "description": "女频原创与耽美重镇，言情、纯爱与同人向作品集中。"
+    },
+    {
+      "name": "番茄小说",
+      "url": "https://fanqienovel.com/",
+      "description": "字节旗下的免费网文平台，广告解锁、下沉市场覆盖广。"
+    },
+    {
+      "name": "七猫免费小说",
+      "url": "https://www.qimao.com/",
+      "description": "免费阅读模式的代表，主打都市、言情与爽文。"
+    },
+    {
+      "name": "纵横中文网",
+      "url": "https://www.zongheng.com/",
+      "description": "老牌男频原创站，历史、玄幻与军事题材见长。"
+    },
+    {
+      "name": "刺猬猫",
+      "url": "https://www.ciweimao.com/",
+      "description": "二次元与轻小说向的原创平台，同人与游戏题材多。"
+    },
+    {
+      "name": "Royal Road",
+      "url": "https://www.royalroad.com/",
+      "description": "英文网络连载社区，LitRPG、奇幻与同人创作活跃。"
+    },
+    {
+      "name": "Webnovel",
+      "url": "https://www.webnovel.com/",
+      "description": "阅文出海的英文网文平台，中国网文的翻译与原创。"
+    },
+    {
+      "name": "Archive of Our Own",
+      "url": "https://archiveofourown.org/",
+      "description": "AO3，全球最大的同人小说库，按标签检索非常细。"
+    }
+  ]
+}

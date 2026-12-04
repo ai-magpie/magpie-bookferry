@@ -1,0 +1,47 @@
+{
+  "id": "book-lists",
+  "title": "书单榜单与奖项",
+  "description": "编辑书单、年度榜单和文学奖，解决「下一本读什么」。",
+  "items": [
+    {
+      "name": "Five Books",
+      "url": "https://fivebooks.com/",
+      "description": "每期请一位领域专家推荐五本书，并说明为什么值得读。"
+    },
+    {
+      "name": "Shepherd",
+      "url": "https://shepherd.com/",
+      "description": "按主题聚合作家推荐书单，适合顺着一个话题深挖。"
+    },
+    {
+      "name": "Gates Notes",
+      "url": "https://www.gatesnotes.com/books",
+      "description": "比尔·盖茨的读书笔记与年度书单，偏非虚构与科技。"
+    },
+    {
+      "name": "The Booker Prizes",
+      "url": "https://thebookerprizes.com/",
+      "description": "布克奖官网，历届得主、入围名单与评委点评都在这里。"
+    },
+    {
+      "name": "Nobel Prize in Literature",
+      "url": "https://www.nobelprize.org/prizes/literature/",
+      "description": "诺贝尔文学奖官方页面，按年份查得主与授奖词。"
+    },
+    {
+      "name": "National Book Awards",
+      "url": "https://www.nationalbook.org/awards-prizes/national-book-awards/",
+      "description": "美国国家图书奖官网，关注美国当代小说与非虚构。"
+    },
+    {
+      "name": "The Pulitzer Prizes",
+      "url": "https://www.pulitzer.org/",
+      "description": "普利策奖官网，书籍、戏剧、音乐与新闻奖的完整档案。"
+    },
+    {
+      "name": "中国作家网",
+      "url": "https://www.chinawriter.com.cn/",
+      "description": "中国作协官网，茅盾文学奖、鲁迅文学奖等文学奖的官方信息。"
+    }
+  ]
+}

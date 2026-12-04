@@ -1,0 +1,52 @@
+{
+  "id": "reading-tools",
+  "title": "阅读器与笔记",
+  "description": "阅读器、书库管理和摘录标注，读完还能留下东西。",
+  "items": [
+    {
+      "name": "Calibre",
+      "url": "https://calibre-ebook.com/",
+      "description": "开源电子书管理器，转换格式、整理书库、推送阅读器。"
+    },
+    {
+      "name": "KOReader",
+      "url": "https://koreader.rocks/",
+      "description": "为墨水屏优化的开源阅读器，PDF 重排与词典体验好。"
+    },
+    {
+      "name": "Thorium Reader",
+      "url": "https://thorium.edrlab.org/",
+      "description": "开源的 EPUB 阅读器，支持无障碍与 OPDS 书库。"
+    },
+    {
+      "name": "静读天下",
+      "url": "https://www.moondownload.com/",
+      "description": "Android 上的老牌阅读器，格式支持全、可高度自定义。"
+    },
+    {
+      "name": "Readwise",
+      "url": "https://readwise.io/",
+      "description": "把 Kindle、Apple Books 等阅读器的划线和笔记同步汇总。"
+    },
+    {
+      "name": "MarginNote",
+      "url": "https://www.marginnote.com/",
+      "description": "把 PDF/EPUB 标注整理成思维导图与复习卡片。"
+    },
+    {
+      "name": "LiquidText",
+      "url": "https://www.liquidtext.net/",
+      "description": "适合研究型阅读的 PDF 工具，可摘取片段自由拼接。"
+    },
+    {
+      "name": "Zotero",
+      "url": "https://www.zotero.org/",
+      "description": "文献管理工具，适合管理 PDF、标注与引用。"
+    },
+    {
+      "name": "Obsidian",
+      "url": "https://obsidian.md/",
+      "description": "本地优先的笔记工具，适合把读书笔记连成知识库。"
+    }
+  ]
+}

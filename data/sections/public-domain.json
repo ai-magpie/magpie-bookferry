@@ -1,0 +1,37 @@
+{
+  "id": "public-domain",
+  "title": "公版与开放书库",
+  "description": "版权到期或开放授权的书，合法免费下载和在线阅读。",
+  "items": [
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/",
+      "description": "最早的公版电子书库，七万多本经典可免费下载。"
+    },
+    {
+      "name": "Standard Ebooks",
+      "url": "https://standardebooks.org/",
+      "description": "志愿者精校的公版书，排版和封面比古登堡更讲究。"
+    },
+    {
+      "name": "Wikisource",
+      "url": "https://zh.wikisource.org/",
+      "description": "维基文库中文版，收录公版典籍、法律文献与历史文本。"
+    },
+    {
+      "name": "HathiTrust",
+      "url": "https://www.hathitrust.org/",
+      "description": "学术机构联合的数字图书馆，可全文检索海量扫描书。"
+    },
+    {
+      "name": "中国哲学书电子化计划",
+      "url": "https://ctext.org/zh",
+      "description": "先秦至清代的汉语典籍原文与检索，研究中国思想的入口。"
+    },
+    {
+      "name": "书格",
+      "url": "https://www.shuge.org/",
+      "description": "开放的古籍扫描资源站，宋元明清善本与画谱。"
+    }
+  ]
+}

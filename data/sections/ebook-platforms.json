@@ -1,0 +1,47 @@
+{
+  "id": "ebook-platforms",
+  "title": "电子书平台",
+  "description": "正版电子书的购买、订阅和跨端阅读，覆盖大众与专业书。",
+  "items": [
+    {
+      "name": "微信读书",
+      "url": "https://weread.qq.com/",
+      "description": "微信生态里的电子书平台，社交读书、无限卡与笔记同步。"
+    },
+    {
+      "name": "Kindle",
+      "url": "https://www.amazon.com/kindle-dbs/storefront",
+      "description": "亚马逊的电子书商店，与 Kindle 设备和 App 深度整合。"
+    },
+    {
+      "name": "Apple Books",
+      "url": "https://www.apple.com/apple-books/",
+      "description": "苹果设备自带的电子书商店，与 iCloud 和系统阅读体验整合。"
+    },
+    {
+      "name": "Google Play Books",
+      "url": "https://play.google.com/store/books",
+      "description": "Google 的电子书商店，支持跨设备同步与上传自有 EPUB。"
+    },
+    {
+      "name": "Kobo",
+      "url": "https://www.kobo.com/",
+      "description": "加拿大电子书品牌，与 Kobo 阅读器深度整合，英文书丰富。"
+    },
+    {
+      "name": "掌阅",
+      "url": "https://www.zhangyue.com/",
+      "description": "国内老牌数字阅读平台，网络文学与出版书都有。"
+    },
+    {
+      "name": "网易蜗牛读书",
+      "url": "https://du.163.com/",
+      "description": "每天免费读一小时的网易阅读 App，偏出版书与人文。"
+    },
+    {
+      "name": "多看阅读",
+      "url": "https://www.duokan.com/",
+      "description": "小米生态的阅读平台，排版与多端同步做得细。"
+    }
+  ]
+}
