@@ -104,6 +104,18 @@
     {
       "host": "ctext.org",
       "reason": "反爬返回 403"
+    },
+    {
+      "host": "mangaupdates.com",
+      "reason": "反爬返回 429"
+    },
+    {
+      "host": "komga.org",
+      "reason": "海外站点，巡检时偶发超时"
+    },
+    {
+      "host": "zh.wikisource.org",
+      "reason": "海外站点，巡检时偶发超时"
     }
   ]
 }
