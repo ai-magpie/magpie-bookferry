@@ -12,7 +12,7 @@
     "author": "ai-magpie",
     "contributing": "发现遗漏或失效的站点，欢迎提交 PR。请按分类收录，每个站点附一句话说明它解决什么问题。提交前运行 `npm run format` 统一格式。",
     "template": false,
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "site": "https://ai-magpie.github.io/magpie-bookferry/"
   },
   "brand": {
