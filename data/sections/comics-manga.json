@@ -1,0 +1,57 @@
+{
+  "id": "comics-manga",
+  "title": "漫画与图像小说",
+  "description": "正版漫画平台、条漫连载与开卷即读的图像叙事。",
+  "items": [
+    {
+      "name": "哔哩哔哩漫画",
+      "url": "https://manga.bilibili.com/",
+      "description": "B 站旗下正版漫画平台，国漫、日漫与韩漫授权连载都全。"
+    },
+    {
+      "name": "腾讯动漫",
+      "url": "https://ac.qq.com/",
+      "description": "国内头部正版漫画平台，海量国漫独家连载，也是日漫正版渠道。"
+    },
+    {
+      "name": "快看漫画",
+      "url": "https://www.kuaikanmanhua.com/",
+      "description": "国内最大的条漫平台，原创国漫与正版韩漫，适合手机竖屏追更。"
+    },
+    {
+      "name": "咚漫",
+      "url": "https://www.dongmanmanhua.cn/",
+      "description": "NAVER Webtoon 官方中文版，正版韩漫条漫每天更新。"
+    },
+    {
+      "name": "Manga Plus",
+      "url": "https://mangaplus.shueisha.co.jp/",
+      "description": "集英社官方免费平台，Jump 系新章节全球同步日更。"
+    },
+    {
+      "name": "VIZ Media",
+      "url": "https://www.viz.com/",
+      "description": "北美最大的英文漫画出版商，海贼王、火影忍者的官方英文版。"
+    },
+    {
+      "name": "WEBTOON",
+      "url": "https://www.webtoon.com/",
+      "description": "NAVER 旗下全球最大的 webtoon 平台英文站，海量免费英化条漫。"
+    },
+    {
+      "name": "AniList",
+      "url": "https://anilist.co/",
+      "description": "漫画与动画数据库加追踪社区，用列表、评分和推荐找下一部。"
+    },
+    {
+      "name": "MangaUpdates",
+      "url": "https://www.mangaupdates.com/",
+      "description": "英文世界最全的漫画发行信息数据库，查版本、追更新、记进度。"
+    },
+    {
+      "name": "Komga",
+      "url": "https://komga.org/",
+      "description": "开源自建漫画媒体服务器，管理 CBZ/PDF 藏书并支持 OPDS。"
+    }
+  ]
+}

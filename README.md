@@ -8,7 +8,7 @@
 
 书舟是一张读书路线图：不知道读什么，从书评、榜单和文学奖出发；决定要读了，比价、借阅、淘二手或下公版；读起来之后，用阅读器和摘录工具留住收获。人工挑选的网站按这三步排好，每个一句话说清用途，官方链接定期巡检。
 
-收录 84 个站点 · 数据更新 2026-12-05
+收录 94 个站点 · 数据更新 2026-12-05
 
 ## 目录
 
@@ -18,6 +18,7 @@
 - [出版品牌](#出版品牌)
 - [电子书平台](#电子书平台)
 - [网络小说与同人](#网络小说与同人)
+- [漫画与图像小说](#漫画与图像小说)
 - [购书与二手书](#购书与二手书)
 - [图书馆与借阅](#图书馆与借阅)
 - [公版与开放书库](#公版与开放书库)
@@ -101,6 +102,21 @@
 - [Royal Road](https://www.royalroad.com/) — 英文网络连载社区，LitRPG、奇幻与同人创作活跃。
 - [Webnovel](https://www.webnovel.com/) — 阅文出海的英文网文平台，中国网文的翻译与原创。
 - [Archive of Our Own](https://archiveofourown.org/) — AO3，全球最大的同人小说库，按标签检索非常细。
+
+## 漫画与图像小说
+
+正版漫画平台、条漫连载与开卷即读的图像叙事。
+
+- [哔哩哔哩漫画](https://manga.bilibili.com/) — B 站旗下正版漫画平台，国漫、日漫与韩漫授权连载都全。
+- [腾讯动漫](https://ac.qq.com/) — 国内头部正版漫画平台，海量国漫独家连载，也是日漫正版渠道。
+- [快看漫画](https://www.kuaikanmanhua.com/) — 国内最大的条漫平台，原创国漫与正版韩漫，适合手机竖屏追更。
+- [咚漫](https://www.dongmanmanhua.cn/) — NAVER Webtoon 官方中文版，正版韩漫条漫每天更新。
+- [Manga Plus](https://mangaplus.shueisha.co.jp/) — 集英社官方免费平台，Jump 系新章节全球同步日更。
+- [VIZ Media](https://www.viz.com/) — 北美最大的英文漫画出版商，海贼王、火影忍者的官方英文版。
+- [WEBTOON](https://www.webtoon.com/) — NAVER 旗下全球最大的 webtoon 平台英文站，海量免费英化条漫。
+- [AniList](https://anilist.co/) — 漫画与动画数据库加追踪社区，用列表、评分和推荐找下一部。
+- [MangaUpdates](https://www.mangaupdates.com/) — 英文世界最全的漫画发行信息数据库，查版本、追更新、记进度。
+- [Komga](https://komga.org/) — 开源自建漫画媒体服务器，管理 CBZ/PDF 藏书并支持 OPDS。
 
 ## 购书与二手书
 
