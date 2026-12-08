@@ -32,6 +32,21 @@
       "name": "BookWyrm",
       "url": "https://joinbookwyrm.com/",
       "description": "去中心化的开源阅读社区，可自建实例，阅读数据归自己。"
+    },
+    {
+      "name": "小花生",
+      "url": "https://www.xiaohuasheng.cn/",
+      "description": "亲子阅读与英语启蒙的经验社区，按年龄段找书单和共读方法。"
+    },
+    {
+      "name": "书伴",
+      "url": "https://bookfere.com/",
+      "description": "以 Kindle 为起点的中文阅读站点，电子书资讯、书摘与读书评论沉淀多年。"
+    },
+    {
+      "name": "藏书馆",
+      "url": "https://www.cangshuguan.com/",
+      "description": "中文在线借阅式阅读社区，按主题书架浏览，找书比价之外的另一条路。"
     }
   ]
 }

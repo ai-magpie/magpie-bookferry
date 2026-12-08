@@ -66,6 +66,10 @@
       "reason": "Node fetch 握手失败，浏览器可正常访问"
     },
     {
+      "host": "szlib.org.cn",
+      "reason": "Node fetch 被服务端断开（other side closed），浏览器可正常访问"
+    },
+    {
       "host": "royalroad.com",
       "reason": "反爬返回 403"
     },
@@ -156,6 +160,10 @@
     {
       "host": "web.hypothes.is",
       "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "perseus.tufts.edu",
+      "reason": "拒绝无头浏览器 UA 返回 403，curl 与浏览器可正常访问"
     }
   ]
 }

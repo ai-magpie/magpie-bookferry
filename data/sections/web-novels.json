@@ -4,6 +4,11 @@
   "description": "连载网文、轻小说和同人创作，按题材和更新追更。",
   "items": [
     {
+      "name": "阅文集团",
+      "url": "https://www.yuewen.com/",
+      "description": "起点、QQ阅读、潇湘、云起等站的母公司，集团层的作品库与 IP 开发总入口。"
+    },
+    {
       "name": "起点中文网",
       "url": "https://www.qidian.com/",
       "description": "阅文旗下的男频网文大站，玄幻、都市与科幻连载最全。"
@@ -67,6 +72,36 @@
       "name": "Wuxiaworld",
       "url": "https://www.wuxiaworld.com/",
       "description": "英文世界最大的中译网文站，把仙侠玄幻译介给英文读者。"
+    },
+    {
+      "name": "云起书院",
+      "url": "https://yunqi.qq.com/",
+      "description": "阅文旗下的女频原创站，言情、古言与豪门题材的签约作者集中。"
+    },
+    {
+      "name": "塔读文学",
+      "url": "https://www.tadu.com/",
+      "description": "免费阅读模式的网文站，短篇与快节奏题材丰富，适合碎片时间。"
+    },
+    {
+      "name": "逐浪网",
+      "url": "https://www.zhulang.com/",
+      "description": "连尚文学旗下的老牌原创站，都市、历史与军事连载稳定。"
+    },
+    {
+      "name": "轻之文库",
+      "url": "https://www.linovel.net/",
+      "description": "中文轻小说与二次元原创平台，题材偏日系，也有翻译作品。"
+    },
+    {
+      "name": "LOFTER",
+      "url": "https://www.lofter.com/",
+      "description": "网易的兴趣社区，同人文、插画与角色创作主要聚集地。"
+    },
+    {
+      "name": "长佩文学",
+      "url": "https://www.gongzicp.com/",
+      "description": "原创耽美向文学站，偏文学性与短篇，与晋江形成另一种口味。"
     }
   ]
 }

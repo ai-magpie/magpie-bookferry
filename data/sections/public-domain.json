@@ -52,6 +52,41 @@
       "name": "Internet Sacred Text Archive",
       "url": "https://sacred-texts.com/",
       "description": "宗教、神话与民俗文献的公版全文档案，查各文明原典英译。"
+    },
+    {
+      "name": "识典古籍",
+      "url": "https://www.shidianguji.com/",
+      "description": "北大与字节合作的公益古籍平台，七万部古籍免费全文检索，带标点、译文与图文对照。"
+    },
+    {
+      "name": "汉典古籍",
+      "url": "https://gj.zdic.net/",
+      "description": "按经史子集分类的繁体古籍站，原文在线阅读，查冷门典籍时补位。"
+    },
+    {
+      "name": "中华典藏",
+      "url": "https://www.diancang.xyz/",
+      "description": "古典文献的整理站点，古籍可在线阅读并下载 TXT，适合离线通读。"
+    },
+    {
+      "name": "古文岛",
+      "url": "https://www.gushiwen.cn/",
+      "description": "原古诗文网，古诗文与文言名篇的注释译文齐全，适合入门读古文。"
+    },
+    {
+      "name": "Perseus Digital Library",
+      "url": "https://www.perseus.tufts.edu/",
+      "description": "塔夫茨大学的古典学数字库，希腊罗马原典对照英译与词形解析。"
+    },
+    {
+      "name": "Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/",
+      "description": "澳洲古登堡分站，收录在主站因版权差异无法上线的作品，澳洲文学与史料较多。"
+    },
+    {
+      "name": "Global Grey Ebooks",
+      "url": "https://www.globalgreyebooks.com/",
+      "description": "手工排版的免费公版书站，偏神秘学、宗教与哲学，EPUB/PDF/Kindle 三种格式。"
     }
   ]
 }

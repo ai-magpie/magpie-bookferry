@@ -14,6 +14,16 @@
       "description": "上海图书馆官网，上图借阅证可远程访问大量数据库。"
     },
     {
+      "name": "首都图书馆",
+      "url": "https://www.clcn.net.cn/",
+      "description": "北京市公共图书馆联合读者卡可用，电子书、报刊与学术库覆盖齐全。"
+    },
+    {
+      "name": "深圳图书馆",
+      "url": "https://www.szlib.org.cn/",
+      "description": "「数字阅读馆」整合二十余个数据库，持证可看二十八万册电子书与听书。"
+    },
+    {
       "name": "Libby",
       "url": "https://libbyapp.com/",
       "description": "OverDrive 的图书馆借阅 App，用本地借书证免费借电子书。"
@@ -47,6 +57,21 @@
       "name": "全国图书馆参考咨询联盟",
       "url": "https://www.ucdrs.cn/",
       "description": "三百六十家馆参与的免费文献传递平台，邮箱即可获取章节。"
+    },
+    {
+      "name": "NSTL 国家科技图书文献中心",
+      "url": "https://www.nstl.gov.cn/",
+      "description": "理工农医文献的国家级保障基地，注册即可申请原文传递与代查代借。"
+    },
+    {
+      "name": "中国科学院文献情报中心",
+      "url": "https://www.las.ac.cn/",
+      "description": "中科院的知识服务平台，科技类期刊、学位论文与图书馆藏检索入口。"
+    },
+    {
+      "name": "BorrowBox",
+      "url": "https://www.borrowbox.com/",
+      "description": "英国与澳洲图书馆通用的借阅 App，凭当地借书证免费借电子书与有声书。"
     },
     {
       "name": "Open Library",

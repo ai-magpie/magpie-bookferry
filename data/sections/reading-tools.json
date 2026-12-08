@@ -72,6 +72,31 @@
       "name": "Kavita",
       "url": "https://www.kavitareader.com/",
       "description": "开源自托管书库服务器，电子书与漫画内置阅读器。"
+    },
+    {
+      "name": "纸间书摘",
+      "url": "https://www.xmnote.com/",
+      "description": "国产读书笔记管理 App，可导入 Kindle、微信读书的摘录，支持 OCR 拍纸质书。"
+    },
+    {
+      "name": "Neat Reader",
+      "url": "https://www.neat-reader.cn/",
+      "description": "中文团队的跨平台 EPUB/TXT 阅读器，排版清爽，网页端可直接打开。"
+    },
+    {
+      "name": "flomo",
+      "url": "https://flomoapp.com/",
+      "description": "轻量碎片笔记，适合随手记一句书摘，再靠标签回看串联。"
+    },
+    {
+      "name": "思源笔记",
+      "url": "https://b3log.org/siyuan/",
+      "description": "开源本地优先的中文笔记工具，块级引用适合把读书笔记织成网。"
+    },
+    {
+      "name": "Clippings.io",
+      "url": "https://clippings.io/",
+      "description": "专做 Kindle 标注与笔记的导出整理，可批量清洗后导入其他工具。"
     }
   ]
 }

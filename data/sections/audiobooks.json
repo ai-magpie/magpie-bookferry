@@ -19,6 +19,16 @@
       "description": "综合音频平台，有声书、电台与人文节目并重。"
     },
     {
+      "name": "云听",
+      "url": "https://www.radio.cn/",
+      "description": "中央广播电视总台的音频平台，聚合全国广播频率，自制精品有声书与人文节目。"
+    },
+    {
+      "name": "番茄畅听",
+      "url": "https://m.changdunovel.com/",
+      "description": "字节旗下的免费听书应用，网文与热门影视原著为主，全程不收会员费。"
+    },
+    {
       "name": "Audible",
       "url": "https://www.audible.com/",
       "description": "亚马逊旗下的有声书平台，英文有声书资源丰富，也含播客。"
@@ -39,19 +49,39 @@
       "description": "知识服务平台，每天听本书与电子书、课程结合。"
     },
     {
+      "name": "看理想",
+      "url": "https://www.vistopia.com.cn/",
+      "description": "梁文道等人文音频节目的出品方，《一千零一夜》《八分》都在这里。"
+    },
+    {
+      "name": "十点读书",
+      "url": "https://www.10dian.com/",
+      "description": "以「十点听书」起家的读书音频平台，会员可畅听千余本好书与领读课。"
+    },
+    {
       "name": "小宇宙",
       "url": "https://www.xiaoyuzhoufm.com/",
       "description": "中文播客平台，读书类节目与作家访谈集中，适合按节目找书。"
     },
     {
-      "name": "微信听书",
-      "url": "https://at.qq.com/",
-      "description": "腾讯官方独立听书应用，有声小说与音频节目免费收听。"
-    },
-    {
       "name": "凯叔讲故事",
       "url": "https://www.kaishustory.com/",
       "description": "面向儿童的原创故事与国学内容平台，亲子哄睡刚需。"
+    },
+    {
+      "name": "镜好听",
+      "url": "https://mirrorvoice.com.tw/",
+      "description": "台湾镜文学旗下的有声书平台，繁体中文出版书与原创 Podcast 订阅畅听。"
+    },
+    {
+      "name": "Libro.fm",
+      "url": "https://libro.fm/",
+      "description": "与独立书店分成的英文有声书商店，无 DRM 下载，可导入自己的播放器。"
+    },
+    {
+      "name": "Downpour",
+      "url": "https://www.downpour.com/",
+      "description": "主打无 DRM 的英文有声书商店，MP3 与 M4B 买断后永久保存。"
     },
     {
       "name": "Storytel",

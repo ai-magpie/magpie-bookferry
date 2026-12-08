@@ -55,13 +55,38 @@
     },
     {
       "name": "上海书评",
-      "url": "https://www.thepaper.cn/list_26878",
+      "url": "https://www.thepaper.cn/channel_168153",
       "description": "澎湃新闻的书评频道，华语写作名家与学术书评集中。"
     },
     {
-      "name": "单读",
-      "url": "https://www.owspace.com/read.html",
-      "description": "单向空间出品的文学与思想媒体，书评、访谈与播客并重。"
+      "name": "凤凰网读书",
+      "url": "https://book.ifeng.com/",
+      "description": "老牌门户读书频道，书评、书摘与人文社科新书资讯日更。"
+    },
+    {
+      "name": "南方周末",
+      "url": "https://www.infzm.com/",
+      "description": "深度报道见长的周报，文化版的图书观察与年度书单分量很足。"
+    },
+    {
+      "name": "The White Review",
+      "url": "https://www.thewhitereview.org/",
+      "description": "英国文学艺术杂志，小说、访谈与评论并重，线上内容全部免费。"
+    },
+    {
+      "name": "联合文学",
+      "url": "https://www.unitas.me/",
+      "description": "台湾老牌文学杂志的线上版，作家专访、书评与文学奖资讯持续更新。"
+    },
+    {
+      "name": "字花",
+      "url": "https://zihua.org.hk/",
+      "description": "香港文学双月刊，关注本地年轻写作者，港台与华语文学的另一切面。"
+    },
+    {
+      "name": "收获",
+      "url": "https://www.shouhuo-harvest.com/",
+      "description": "中国当代文学最重要的纯文学杂志之一，官网可投稿并了解新刊目录。"
     }
   ]
 }

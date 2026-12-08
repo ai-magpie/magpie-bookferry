@@ -4,6 +4,11 @@
   "description": "出版社和独立出版品牌，顺着品牌品味找下一本。",
   "items": [
     {
+      "name": "商务印书馆",
+      "url": "https://www.cp.com.cn/",
+      "description": "百年学术老社，社科、语言学与工具书书目查询的第一站。"
+    },
+    {
       "name": "理想国",
       "url": "https://www.ilixiangguo.com/",
       "description": "广西师大出版社旗下的出版品牌，人文社科与华语文学见长。"
@@ -39,6 +44,36 @@
       "description": "综合性出版公司，电影、艺术、历史与童书品牌线丰富。"
     },
     {
+      "name": "果麦文化",
+      "url": "https://www.goldmye.com/",
+      "description": "以文学与人文经典为主力的出版品牌，公版书的装帧与译本口碑稳定。"
+    },
+    {
+      "name": "读客文化",
+      "url": "https://www.dookbook.com/",
+      "description": "以「三个圈」等经典书系著称的大众出版机构，外版畅销书引进速度快。"
+    },
+    {
+      "name": "博集天卷",
+      "url": "https://www.booky.com.cn/",
+      "description": "中南传媒旗下的出版公司，文学小说与经管励志的畅销书生产大户。"
+    },
+    {
+      "name": "上海文艺出版社",
+      "url": "https://www.shwenyi.com.cn/",
+      "description": "上海的老牌文艺社，当代华语小说与文学评论书系齐全。"
+    },
+    {
+      "name": "上海古籍出版社",
+      "url": "https://www.guji.com.cn/",
+      "description": "古籍整理与文史研究的重镇，典籍校注与学术著作的权威出版方。"
+    },
+    {
+      "name": "社会科学文献出版社",
+      "url": "https://www.ssap.com.cn/",
+      "description": "社科与学术出版的专业社，皮书系列与人文社科专著的主要来源。"
+    },
+    {
       "name": "Penguin",
       "url": "https://www.penguin.co.uk/",
       "description": "英国企鹅出版社，经典文学与大众纸皮书的代名词。"
@@ -47,16 +82,6 @@
       "name": "NYRB Classics",
       "url": "https://www.nyrb.com/",
       "description": "以「复活绝版好书」著称的出版品牌，按图索骥找被遗忘的文学经典。"
-    },
-    {
-      "name": "Faber",
-      "url": "https://www.faber.co.uk/",
-      "description": "英国老牌文学出版社，诗歌、小说与戏剧书目完整的官方入口。"
-    },
-    {
-      "name": "Fitzcarraldo Editions",
-      "url": "https://fitzcarraldoeditions.com/",
-      "description": "以蓝色封面著称的英国独立出版社，专注文学与思想随笔。"
     }
   ]
 }
