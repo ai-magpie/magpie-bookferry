@@ -64,9 +64,39 @@
       "description": "讲谈社官方免费漫画平台，与 Manga Plus 对位的免费日漫渠道。"
     },
     {
-      "name": "Sukima",
-      "url": "https://www.sukima.me/",
-      "description": "日本免费漫画平台，约十万部正版作品每日轮换免费读。"
+      "name": "看漫画",
+      "url": "https://www.kanman.com/",
+      "description": "小明太极旗下的原创国漫平台，《斗破苍穹》《偷星九月天》等正版授权连载。"
+    },
+    {
+      "name": "漫客栈",
+      "url": "https://www.mkzhan.com/",
+      "description": "知音漫客体系的原创漫画站，经典国漫存量大，适合回头补完老作品。"
+    },
+    {
+      "name": "カドコミ",
+      "url": "https://comic-walker.com/",
+      "description": "KADOKAWA 官方的免费漫画站，异世界与 FLOS COMIC 等品牌线连载同步。"
+    },
+    {
+      "name": "Tapas",
+      "url": "https://tapas.io/",
+      "description": "英文条漫与轻小说社区，偏轻松恋爱与日常题材，免费章节多。"
+    },
+    {
+      "name": "Lezhin Comics",
+      "url": "https://www.lezhinus.com/",
+      "description": "韩国 Lezhin 的英文站，成人向剧情条漫的头部平台，题材比 WEBTOON 更大胆。"
+    },
+    {
+      "name": "Fantagraphics",
+      "url": "https://www.fantagraphics.com/",
+      "description": "美国独立漫画出版重镇，文学图像小说与经典漫画档案的权威书目。"
+    },
+    {
+      "name": "SelfMadeHero",
+      "url": "https://www.selfmadehero.com/",
+      "description": "英国独立图像小说出版社，文学改编与传记漫画做得最认真的一家。"
     }
   ]
 }

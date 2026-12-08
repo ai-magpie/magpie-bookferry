@@ -39,6 +39,36 @@
       "description": "普利策奖官网，书籍、戏剧、音乐与新闻奖的完整档案。"
     },
     {
+      "name": "Dublin Literary Award",
+      "url": "https://dublinliteraryaward.ie/",
+      "description": "全球图书馆提名的英语小说奖，长名单横跨各国译本，视野比英美奖项更宽。"
+    },
+    {
+      "name": "本屋大赏",
+      "url": "https://www.hontai.or.jp/",
+      "description": "日本书店店员投票选出的年度小说奖，获奖作多半很快有中译本。"
+    },
+    {
+      "name": "豆瓣读书 Top 250",
+      "url": "https://book.douban.com/top250",
+      "description": "中文读者长期打分沉淀出的经典榜，不知道从哪本读起时的稳妥起点。"
+    },
+    {
+      "name": "中国全民阅读网",
+      "url": "https://www.nationalreading.gov.cn/",
+      "description": "中宣部指导的全民阅读官方站点，「中国好书」月榜与年度榜在此发布。"
+    },
+    {
+      "name": "台北国际书展大奖",
+      "url": "https://www.tibe.org.tw/",
+      "description": "台北书展基金会的年度华文出版奖，看繁体中文原创与非虚构的窗口。"
+    },
+    {
+      "name": "香港出版双年奖",
+      "url": "https://www.hkpba.org/",
+      "description": "香港出版学会主办的双年评选，港版书与设计类出版物的质量参考。"
+    },
+    {
       "name": "中国作家网",
       "url": "https://www.chinawriter.com.cn/",
       "description": "中国作协官网，茅盾文学奖、鲁迅文学奖等文学奖的官方信息。"

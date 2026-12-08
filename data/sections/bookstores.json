@@ -24,23 +24,13 @@
       "description": "二手书循环平台，品相分级与回收定价比较省心。"
     },
     {
-      "name": "中国图书网",
+      "name": "中图网",
       "url": "https://www.bookschina.com/",
       "description": "主打折扣库存书的中文网上书店，适合淘便宜好书。"
     },
     {
-      "name": "Bookshop.org",
-      "url": "https://bookshop.org/",
-      "description": "买新书可以支持独立书店的英文平台，部分收入分给书店。"
-    },
-    {
-      "name": "AbeBooks",
-      "url": "https://www.abebooks.com/",
-      "description": "亚马逊旗下的旧书与珍本平台，外文绝版书资源多。"
-    },
-    {
       "name": "新华书店网上商城",
-      "url": "https://www.xhsdzd.com/",
+      "url": "https://www.xhsd.com/",
       "description": "新华书店总店牵头的官方商城，全国门店联动的全品种渠道。"
     },
     {
@@ -59,9 +49,24 @@
       "description": "面向学生与旧书爱好者的二手书商城，低价淘旧教材教辅。"
     },
     {
-      "name": "ThriftBooks",
-      "url": "https://www.thriftbooks.com/",
-      "description": "北美大型二手书电商，低价外文旧书与免邮门槛友好。"
+      "name": "中国书店",
+      "url": "https://www.zgsd.net/",
+      "description": "1952 年成立的国营古旧书店，琉璃厂等十余家门店，主营古籍与文史旧书。"
+    },
+    {
+      "name": "闲鱼",
+      "url": "https://www.goofish.com/",
+      "description": "二手交易平台上的图书区，个人卖家多，绝版与套装书常能捡漏。"
+    },
+    {
+      "name": "漫游鲸",
+      "url": "https://www.manyoujing.net/",
+      "description": "闲置书循环平台，按原价回收旧书，好书低至一五折，主打低成本淘书。"
+    },
+    {
+      "name": "香港三联书店",
+      "url": "https://www.jointpublishing.com/",
+      "description": "香港三联的官方门市与网店，港版人文社科书与繁体出版物直购渠道。"
     }
   ]
 }

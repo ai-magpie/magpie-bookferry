@@ -10,7 +10,7 @@
     },
     {
       "name": "Kindle",
-      "url": "https://www.amazon.com/kindle-dbs/storefront",
+      "url": "https://www.amazon.com/amz-books/store",
       "description": "亚马逊的电子书商店，与 Kindle 设备和 App 深度整合。"
     },
     {
@@ -42,6 +42,21 @@
       "name": "多看阅读",
       "url": "https://www.duokan.com/",
       "description": "小米生态的阅读平台，排版与多端同步做得细。"
+    },
+    {
+      "name": "当当云阅读",
+      "url": "https://e.dangdang.com/",
+      "description": "当当的数字阅读产品，出版物电子书与听书合一的会员书库。"
+    },
+    {
+      "name": "京东读书",
+      "url": "https://e.jd.com/",
+      "description": "京东的电子书频道，上新快、品类全，与纸质书促销常联动。"
+    },
+    {
+      "name": "华为阅读",
+      "url": "https://consumer.huawei.com/cn/mobileservices/books/",
+      "description": "华为设备内置的阅读应用，聚合多家出版社的正版书与有声内容。"
     },
     {
       "name": "豆瓣阅读",
