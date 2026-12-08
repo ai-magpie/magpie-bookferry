@@ -34,6 +34,26 @@
       "description": "英国文学杂志，以发掘新锐小说与非虚构写作著称。"
     },
     {
+      "name": "The Guardian Books",
+      "url": "https://www.theguardian.com/books",
+      "description": "卫报图书频道，书评、访谈与年度书单免费日更，英文新书资讯的低门槛入口。"
+    },
+    {
+      "name": "The Millions",
+      "url": "https://themillions.com/",
+      "description": "以「季度新书前瞻」著称的英文书评站，每季大列表帮你提前锁定想读的书。"
+    },
+    {
+      "name": "Asymptote",
+      "url": "https://www.asymptotejournal.com/",
+      "description": "国际文学翻译季刊，多语对照译文与各国文学策展，发现尚未引进的世界文学。"
+    },
+    {
+      "name": "Words Without Borders",
+      "url": "https://wordswithoutborders.org/",
+      "description": "专注国际文学的数字杂志，按国家与语言浏览全球当代文学译文。"
+    },
+    {
       "name": "上海书评",
       "url": "https://www.thepaper.cn/list_26878",
       "description": "澎湃新闻的书评频道，华语写作名家与学术书评集中。"

@@ -37,6 +37,31 @@
       "name": "AbeBooks",
       "url": "https://www.abebooks.com/",
       "description": "亚马逊旗下的旧书与珍本平台，外文绝版书资源多。"
+    },
+    {
+      "name": "新华书店网上商城",
+      "url": "https://www.xhsdzd.com/",
+      "description": "新华书店总店牵头的官方商城，全国门店联动的全品种渠道。"
+    },
+    {
+      "name": "博库网",
+      "url": "https://www.bookuu.com/",
+      "description": "浙江出版联合集团旗下图书电商，出版社直供常有渠道价。"
+    },
+    {
+      "name": "文轩网",
+      "url": "https://www.winxuan.com/",
+      "description": "新华文轩旗下图书电商，教材教辅与川版书货源齐全。"
+    },
+    {
+      "name": "有路网",
+      "url": "https://www.youlu.net/",
+      "description": "面向学生与旧书爱好者的二手书商城，低价淘旧教材教辅。"
+    },
+    {
+      "name": "ThriftBooks",
+      "url": "https://www.thriftbooks.com/",
+      "description": "北美大型二手书电商，低价外文旧书与免邮门槛友好。"
     }
   ]
 }

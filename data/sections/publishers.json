@@ -44,6 +44,16 @@
       "description": "英国企鹅出版社，经典文学与大众纸皮书的代名词。"
     },
     {
+      "name": "NYRB Classics",
+      "url": "https://www.nyrb.com/",
+      "description": "以「复活绝版好书」著称的出版品牌，按图索骥找被遗忘的文学经典。"
+    },
+    {
+      "name": "Faber",
+      "url": "https://www.faber.co.uk/",
+      "description": "英国老牌文学出版社，诗歌、小说与戏剧书目完整的官方入口。"
+    },
+    {
       "name": "Fitzcarraldo Editions",
       "url": "https://fitzcarraldoeditions.com/",
       "description": "以蓝色封面著称的英国独立出版社，专注文学与思想随笔。"

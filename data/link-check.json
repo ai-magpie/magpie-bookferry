@@ -116,6 +116,46 @@
     {
       "host": "zh.wikisource.org",
       "reason": "海外站点，巡检时偶发超时"
+    },
+    {
+      "host": "theguardian.com",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "themillions.com",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "asymptotejournal.com",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "wordswithoutborders.org",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "faber.co.uk",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "everand.com",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "thriftbooks.com",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "openlibrary.org",
+      "reason": "当前网络环境下不可达"
+    },
+    {
+      "host": "sacred-texts.com",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "web.hypothes.is",
+      "reason": "当前网络环境下不可达"
     }
   ]
 }

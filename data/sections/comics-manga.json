@@ -52,6 +52,21 @@
       "name": "Komga",
       "url": "https://komga.org/",
       "description": "开源自建漫画媒体服务器，管理 CBZ/PDF 藏书并支持 OPDS。"
+    },
+    {
+      "name": "BOOKWALKER",
+      "url": "https://bookwalker.com/",
+      "description": "KADOKAWA 旗下全球电子书店，正版日漫与轻小说的首选。"
+    },
+    {
+      "name": "マガポケ",
+      "url": "https://pocket.shonenmagazine.com/",
+      "description": "讲谈社官方免费漫画平台，与 Manga Plus 对位的免费日漫渠道。"
+    },
+    {
+      "name": "Sukima",
+      "url": "https://www.sukima.me/",
+      "description": "日本免费漫画平台，约十万部正版作品每日轮换免费读。"
     }
   ]
 }

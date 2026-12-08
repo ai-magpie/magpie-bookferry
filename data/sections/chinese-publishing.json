@@ -1,0 +1,37 @@
+{
+  "id": "chinese-publishing",
+  "title": "中文出版与书讯",
+  "description": "中文出版社官网、书讯月报与行业好书榜，顺藤摸瓜找下一本中文书。",
+  "items": [
+    {
+      "name": "商务印书馆",
+      "url": "https://www.cp.com.cn/",
+      "description": "百年学术老社的官网，社科与工具书书目查询的第一站。"
+    },
+    {
+      "name": "三联生活周刊",
+      "url": "https://www.lifeweek.com.cn/",
+      "description": "三联旗下的数字刊网站，长文、书评与人文课程一站式可读。"
+    },
+    {
+      "name": "中华读书报",
+      "url": "https://zhonghua.gmw.cn/zhdsb.htm",
+      "description": "光明日报报业集团的读书周报，出版动态与书评书讯的老牌来源。"
+    },
+    {
+      "name": "新京报书评周刊",
+      "url": "https://www.bjnews.com.cn/",
+      "description": "新京报旗下书评周刊，每周专题书单与年度好书榜的中文标杆。"
+    },
+    {
+      "name": "界面文化",
+      "url": "https://www.jiemian.com/",
+      "description": "界面新闻文化频道，「一周新书推荐」与深度文化批评持续更新。"
+    },
+    {
+      "name": "百道好书榜",
+      "url": "https://www.bookdao.com/",
+      "description": "出版行业媒体按月发布的好书榜，十三类两百种，选书风向参考。"
+    }
+  ]
+}

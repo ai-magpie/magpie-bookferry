@@ -32,6 +32,26 @@
       "name": "WorldCat",
       "url": "https://www.worldcat.org/",
       "description": "全球图书馆联合目录，查一本书在哪些馆有纸本收藏。"
+    },
+    {
+      "name": "浙江图书馆",
+      "url": "https://www.zjlib.cn/",
+      "description": "支持支付宝线上办证的省级馆，注册即享海量数字资源。"
+    },
+    {
+      "name": "广州图书馆",
+      "url": "https://www.gzlib.org.cn/",
+      "description": "微信注册读者证后可远程访问知网、万方等学术数据库。"
+    },
+    {
+      "name": "全国图书馆参考咨询联盟",
+      "url": "https://www.ucdrs.cn/",
+      "description": "三百六十家馆参与的免费文献传递平台，邮箱即可获取章节。"
+    },
+    {
+      "name": "Open Library",
+      "url": "https://openlibrary.org/",
+      "description": "Internet Archive 的「每本书一页」书目库，可借阅公版电子书。"
     }
   ]
 }
