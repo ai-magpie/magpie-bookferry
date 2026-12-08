@@ -42,6 +42,21 @@
       "name": "多看阅读",
       "url": "https://www.duokan.com/",
       "description": "小米生态的阅读平台，排版与多端同步做得细。"
+    },
+    {
+      "name": "豆瓣阅读",
+      "url": "https://read.douban.com/",
+      "description": "豆瓣旗下电子书平台，甄选出版物电子书与独家原创作品。"
+    },
+    {
+      "name": "得到电子书",
+      "url": "https://www.igetget.com/",
+      "description": "知识服务品牌旗下的电子书库，会员畅读经管人文类正版书。"
+    },
+    {
+      "name": "Everand",
+      "url": "https://www.everand.com/",
+      "description": "海外订阅制电子书与有声书综合库，月费畅读百万级英文书目。"
     }
   ]
 }

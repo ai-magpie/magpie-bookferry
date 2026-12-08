@@ -32,6 +32,26 @@
       "name": "书格",
       "url": "https://www.shuge.org/",
       "description": "开放的古籍扫描资源站，宋元明清善本与画谱。"
+    },
+    {
+      "name": "中华古籍智慧化服务平台",
+      "url": "https://guji.nlc.cn/",
+      "description": "国家图书馆的古籍影像与全文服务平台，十万部善本免费在线阅览。"
+    },
+    {
+      "name": "籍合网",
+      "url": "https://www.ancientbooks.cn/",
+      "description": "中华书局旗下古籍数字门户，以权威整理本古籍为核心。"
+    },
+    {
+      "name": "Faded Page",
+      "url": "https://www.fadedpage.com/",
+      "description": "加拿大志愿者公版电子书库，作者逝世七十年以上才收录。"
+    },
+    {
+      "name": "Internet Sacred Text Archive",
+      "url": "https://sacred-texts.com/",
+      "description": "宗教、神话与民俗文献的公版全文档案，查各文明原典英译。"
     }
   ]
 }

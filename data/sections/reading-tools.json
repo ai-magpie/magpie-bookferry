@@ -47,6 +47,31 @@
       "name": "Obsidian",
       "url": "https://obsidian.md/",
       "description": "本地优先的笔记工具，适合把读书笔记连成知识库。"
+    },
+    {
+      "name": "Koodo Reader",
+      "url": "https://koodoreader.com/",
+      "description": "开源跨平台电子书阅读器，支持十五种格式，含网页版。"
+    },
+    {
+      "name": "Readwise Reader",
+      "url": "https://readwise.io/read",
+      "description": "重度阅读者的「稍后读」阅读器，网页、电子书与 RSS 一处读完。"
+    },
+    {
+      "name": "Hypothesis",
+      "url": "https://web.hypothes.is/",
+      "description": "开放的网页与 PDF 批注工具，可公开协作讨论，学术圈常用。"
+    },
+    {
+      "name": "Instapaper",
+      "url": "https://www.instapaper.com/",
+      "description": "老牌稍后读服务，把网页存成清爽排版离线阅读。"
+    },
+    {
+      "name": "Kavita",
+      "url": "https://www.kavitareader.com/",
+      "description": "开源自托管书库服务器，电子书与漫画内置阅读器。"
     }
   ]
 }

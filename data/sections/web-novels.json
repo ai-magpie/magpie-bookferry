@@ -47,6 +47,26 @@
       "name": "Archive of Our Own",
       "url": "https://archiveofourown.org/",
       "description": "AO3，全球最大的同人小说库，按标签检索非常细。"
+    },
+    {
+      "name": "飞卢小说网",
+      "url": "https://www.faloo.com/",
+      "description": "以「脑洞文」见长的老牌网文站，二次元与同人向内容突出。"
+    },
+    {
+      "name": "17K小说网",
+      "url": "https://www.17k.com/",
+      "description": "中文在线旗下老牌网文平台，现实题材与军事历史见长。"
+    },
+    {
+      "name": "潇湘书院",
+      "url": "https://www.xxsy.net/",
+      "description": "阅文旗下最早的女频网文站之一，与晋江构成女频双选择。"
+    },
+    {
+      "name": "Wuxiaworld",
+      "url": "https://www.wuxiaworld.com/",
+      "description": "英文世界最大的中译网文站，把仙侠玄幻译介给英文读者。"
     }
   ]
 }

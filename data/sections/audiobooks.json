@@ -42,6 +42,21 @@
       "name": "小宇宙",
       "url": "https://www.xiaoyuzhoufm.com/",
       "description": "中文播客平台，读书类节目与作家访谈集中，适合按节目找书。"
+    },
+    {
+      "name": "微信听书",
+      "url": "https://at.qq.com/",
+      "description": "腾讯官方独立听书应用，有声小说与音频节目免费收听。"
+    },
+    {
+      "name": "凯叔讲故事",
+      "url": "https://www.kaishustory.com/",
+      "description": "面向儿童的原创故事与国学内容平台，亲子哄睡刚需。"
+    },
+    {
+      "name": "Storytel",
+      "url": "https://www.storytel.com/",
+      "description": "北欧头部订阅制有声书平台，四十万书目支持边听边读。"
     }
   ]
 }
